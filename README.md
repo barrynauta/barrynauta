@@ -12,9 +12,9 @@ Enterprise architect in the European public sector, working on interoperability,
 - 📚 [kb-stack-docs](https://github.com/barrynauta/kb-stack-docs): a local-first markdown knowledge base for LLM retrieval
 - 🪞 [aipse](https://github.com/barrynauta/aipse): the ideas behind AIpse, a local, values-aware digital second self
 - 🌳 [arbasoen](https://github.com/barrynauta/arbasoen): turns genealogy data into family history books. Three books (Dutch, CC BY 4.0) made with a customised version:
-  - Stamboom Familie Nauta - de Jonge [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23142859.svg)](https://doi.org/10.5281/zenodo.23142859)
-  - Stamboom Familie Nauta - Kieft [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24715118.svg)](https://doi.org/10.5281/zenodo.24715118)
-  - Stamboom Familie de Jonge - van de Stouwe [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24715182.svg)](https://doi.org/10.5281/zenodo.24715182)
+  - Stamboom Familie Nauta - de Jonge [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23142859-blue)](https://doi.org/10.5281/zenodo.23142859)
+  - Stamboom Familie Nauta - Kieft [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24715118-blue)](https://doi.org/10.5281/zenodo.24715118)
+  - Stamboom Familie de Jonge - van de Stouwe [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24715182-blue)](https://doi.org/10.5281/zenodo.24715182)
 
 Personal projects, built with Claude Code as a pair. They don't speak for the Commission or any employer.
 
