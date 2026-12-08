@@ -4,7 +4,7 @@ Enterprise architect in the European public sector, working on interoperability,
 
 - 🏛️ Architect on [Simpl-Open](https://simpl-programme.ec.europa.eu/), the European Commission's open-source middleware for data spaces: architecture review, technical assurance and documentation quality across a multi-contractor programme
 - 🧭 Former lead architect of [EIRA](https://interoperable-europe.ec.europa.eu/collection/interoperability-architecture-solutions), the European Interoperability Reference Architecture, and co-initiator of CarTool, the Archi plug-in for modelling with it
-- 🏗️ Set up the architecture office at Digitaal Vlaanderen and chaired its architecture boards for four years
+
 
 #### What you'll find here
 
