@@ -31,9 +31,9 @@ Small macOS apps in [mac-apps](https://github.com/barrynauta/mac-apps); everythi
 
   <img src="https://github.com/barrynauta/mac-apps/raw/main/posture-pal/docs/bow.gif" height="120" alt="Posture Pal bowing">
 
-- 🦆 [Quack](https://github.com/barrynauta/mac-apps/tree/main/quack): rubber-duck debugging, except the duck talks back. Talk to Claude Code hands-free and hear its replies, with local Whisper, a local voice and the Mac's echo cancellation so you can talk over it
+- 🦆 [Quack](https://github.com/barrynauta/quack): rubber-duck debugging, except the duck talks back. Talk to Claude Code hands-free and hear its replies, with local Whisper, a local voice and the Mac's echo cancellation so you can talk over it
 
-  <img src="https://github.com/barrynauta/mac-apps/raw/main/quack/docs/logo.png" height="100" alt="Quack, a rubber duck that talks back">
+  <img src="https://github.com/barrynauta/quack/raw/main/docs/logo.png" height="100" alt="Quack, a rubber duck that talks back">
 
 **Family history**
 
