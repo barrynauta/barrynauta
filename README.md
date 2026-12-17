@@ -21,9 +21,17 @@ Enterprise architect in the European public sector, working on interoperability,
 
 **Mac apps**
 
-- 🍅 [mac-apps](https://github.com/barrynauta/mac-apps): Focus Board, an Eisenhower matrix with a Today list and your calendar, with an optional Pomodoro timer (and its tomato), posture nudges and plugins such as a photo of the day; Posture Pal, a grizzly in a judo gi who reminds you to sit tall; and 🦆 [Quack](https://github.com/barrynauta/mac-apps/tree/main/quack), rubber-duck debugging except the duck talks back: talk to Claude Code hands-free and hear its replies, with local Whisper, a local voice and the Mac's echo cancellation so you can talk over it
+Small macOS apps in [mac-apps](https://github.com/barrynauta/mac-apps); everything they keep stays on your Mac.
 
-  <img src="https://github.com/barrynauta/mac-apps/raw/main/posture-pal/docs/bow.gif" height="120" alt="Posture Pal bowing"> <img src="https://github.com/barrynauta/mac-apps/raw/main/focus-board/docs/tomato.png" height="80" alt="The Focus Board tomato in its five moods">
+- 🍅 [Focus Board](https://github.com/barrynauta/mac-apps/tree/main/focus-board): an Eisenhower matrix with a Today list and your calendar, with an optional Pomodoro timer (and its tomato), posture nudges and plugins such as a photo of the day
+
+  <img src="https://github.com/barrynauta/mac-apps/raw/main/focus-board/docs/tomato.png" height="80" alt="The Focus Board tomato in its five moods">
+
+- 🐻 [Posture Pal](https://github.com/barrynauta/mac-apps/tree/main/posture-pal): a grizzly in a judo gi who reminds you to sit tall
+
+  <img src="https://github.com/barrynauta/mac-apps/raw/main/posture-pal/docs/bow.gif" height="120" alt="Posture Pal bowing">
+
+- 🦆 [Quack](https://github.com/barrynauta/mac-apps/tree/main/quack): rubber-duck debugging, except the duck talks back. Talk to Claude Code hands-free and hear its replies, with local Whisper, a local voice and the Mac's echo cancellation so you can talk over it
 
 **Family history**
 
