@@ -33,6 +33,8 @@ Small macOS apps in [mac-apps](https://github.com/barrynauta/mac-apps); everythi
 
 - 🦆 [Quack](https://github.com/barrynauta/mac-apps/tree/main/quack): rubber-duck debugging, except the duck talks back. Talk to Claude Code hands-free and hear its replies, with local Whisper, a local voice and the Mac's echo cancellation so you can talk over it
 
+  <img src="https://github.com/barrynauta/mac-apps/raw/main/quack/docs/logo.png" height="100" alt="Quack, a rubber duck that talks back">
+
 **Family history**
 
 - 🌳 [arbasoen](https://github.com/barrynauta/arbasoen): turns genealogy data into family history books. Three books (Dutch, CC BY 4.0) made with a customised version:
