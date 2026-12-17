@@ -21,11 +21,11 @@ Enterprise architect in the European public sector, working on interoperability,
 
 **Mac apps**
 
-Small macOS apps in [mac-apps](https://github.com/barrynauta/mac-apps); everything they keep stays on your Mac.
+Small macOS apps; everything they keep stays on your Mac.
 
-- 🍅 [Focus Board](https://github.com/barrynauta/mac-apps/tree/main/focus-board): an Eisenhower matrix with a Today list and your calendar, with an optional Pomodoro timer (and its tomato), posture nudges and plugins such as a photo of the day
+- 🍅 [Focus Board](https://github.com/barrynauta/focus-board): an Eisenhower matrix with a Today list and your calendar, with an optional Pomodoro timer (and its tomato), posture nudges and plugins such as a photo of the day
 
-  <img src="https://github.com/barrynauta/mac-apps/raw/main/focus-board/docs/tomato.png" height="80" alt="The Focus Board tomato in its five moods">
+  <img src="https://github.com/barrynauta/focus-board/raw/main/docs/tomato.png" height="80" alt="The Focus Board tomato in its five moods">
 
 - 🐻 [Posture Pal](https://github.com/barrynauta/mac-apps/tree/main/posture-pal): a grizzly in a judo gi who reminds you to sit tall
 
