@@ -10,7 +10,7 @@ Enterprise architect in the European public sector, working on interoperability,
 
 **Architecture and data spaces**
 
-- 🏭 [spec-factory](https://github.com/barrynauta/spec-factory): a pipeline that reads software specifications, records every gap as a decision, then lets isolated agents write the tests and build the component from the specs alone
+- ⛵ [SAIL](https://github.com/barrynauta/spec-factory) (Specification-based AI Lab, formerly spec-factory): a pipeline that reads software specifications, records every gap as a decision, then lets isolated agents write the tests and build the component from the specs alone
 - 🧪 [simpl-local](https://github.com/barrynauta/simpl-local): local evaluation stacks for Simpl-Open components, each running in isolation on one Mac, to test how modular they really are
 
 **AI and knowledge**
