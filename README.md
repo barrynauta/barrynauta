@@ -27,9 +27,9 @@ Small macOS apps; everything they keep stays on your Mac.
 
   <img src="https://github.com/barrynauta/focus-board/raw/main/docs/tomato.png" height="80" alt="The Focus Board tomato in its five moods">
 
-- 🐻 [Posture Pal](https://github.com/barrynauta/mac-apps/tree/main/posture-pal): a grizzly in a judo gi who reminds you to sit tall
+- 🐻 [Posture Pal](https://github.com/barrynauta/posture-pal): a grizzly in a judo gi who reminds you to sit tall
 
-  <img src="https://github.com/barrynauta/mac-apps/raw/main/posture-pal/docs/bow.gif" height="120" alt="Posture Pal bowing">
+  <img src="https://github.com/barrynauta/posture-pal/raw/main/docs/bow.gif" height="120" alt="Posture Pal bowing">
 
 - 🦆 [Quack](https://github.com/barrynauta/quack): rubber-duck debugging, except the duck talks back. Talk to Claude Code hands-free and hear its replies, with local Whisper, a local voice and the Mac's echo cancellation so you can talk over it
 
