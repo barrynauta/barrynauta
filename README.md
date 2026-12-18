@@ -10,7 +10,7 @@ Enterprise architect in the European public sector, working on interoperability,
 
 **Architecture and data spaces**
 
-- ⛵ [SAIL](https://github.com/barrynauta/spec-factory) (Specification-based AI Lab, formerly spec-factory): a pipeline that reads software specifications, records every gap as a decision, then lets isolated agents write the tests and build the component from the specs alone
+- ⛵ [SAIL](https://github.com/barrynauta/sail) (Specification-based AI Lab, formerly spec-factory): a pipeline that reads software specifications, records every gap as a decision, then lets isolated agents write the tests and build the component from the specs alone
 - 🧪 [simpl-local](https://github.com/barrynauta/simpl-local): local evaluation stacks for Simpl-Open components, each running in isolation on one Mac, to test how modular they really are
 
 **AI and knowledge**
@@ -35,7 +35,7 @@ Small macOS apps; everything they keep stays on your Mac.
 
   <img src="https://github.com/barrynauta/quack/raw/main/docs/logo.png" height="100" alt="Quack, a rubber duck that talks back">
 
-- 🖱️ [Paddle](https://github.com/barrynauta/paddle): desktop hands for Claude Code. It reads and operates your Mac's apps through the accessibility tree instead of screenshots, and asks before anything that sends, deletes or buys. Pairs with Quack: you talk, Paddle clicks
+- 🐥 [Paddle](https://github.com/barrynauta/paddle): desktop hands for Claude Code. It reads and operates your Mac's apps through the accessibility tree instead of screenshots, and asks before anything that sends, deletes or buys. Pairs with Quack: you talk, Paddle clicks
 
   <img src="https://github.com/barrynauta/paddle/raw/main/docs/logo.png" height="100" alt="Paddle, a duckling at a keyboard and mouse">
 
