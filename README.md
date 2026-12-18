@@ -35,6 +35,10 @@ Small macOS apps; everything they keep stays on your Mac.
 
   <img src="https://github.com/barrynauta/quack/raw/main/docs/logo.png" height="100" alt="Quack, a rubber duck that talks back">
 
+- 🖱️ [Paddle](https://github.com/barrynauta/paddle): desktop hands for Claude Code. It reads and operates your Mac's apps through the accessibility tree instead of screenshots, and asks before anything that sends, deletes or buys. Pairs with Quack: you talk, Paddle clicks
+
+  <img src="https://github.com/barrynauta/paddle/raw/main/docs/logo.png" height="100" alt="Paddle, a duckling at a keyboard and mouse">
+
 **Family history**
 
 - 🌳 [arbasoen](https://github.com/barrynauta/arbasoen): turns genealogy data into family history books. Three books (Dutch, CC BY 4.0) made with a customised version:
