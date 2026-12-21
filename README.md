@@ -10,6 +10,7 @@ Enterprise architect in the European public sector, working on interoperability,
 
 - ⛵ [SAIL](https://github.com/barrynauta/sail) (Specification-based AI Lab, formerly spec-factory): a pipeline that reads software specifications, records every gap as a decision, then lets isolated agents write the tests and build the component from the specs alone
 - 🧪 [simpl-local](https://github.com/barrynauta/simpl-local): local evaluation stacks for Simpl-Open components, each running in isolation on one Mac, to test how modular they really are
+- 🇪🇺 [iop](https://github.com/barrynauta/iop): tooling for the European interoperability landscape (EIRA, CAMSS, EIF): turns the EIRA models into searchable notes and offers a local, read-only MCP server that gives an AI client the official EIRA model
 
 **AI and knowledge**
 
