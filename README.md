@@ -22,14 +22,12 @@ Enterprise architect in the European public sector, working on interoperability,
 
 Small macOS apps; everything they keep stays on your Mac.
 
-- 🍅 [Focus Board](https://github.com/barrynauta/focus-board): an Eisenhower matrix with a Today list and your calendar, with an optional Pomodoro timer (and its tomato), posture nudges and plugins such as a photo of the day
-
-  <img src="https://github.com/barrynauta/focus-board/raw/main/docs/tomato.png" height="80" alt="The Focus Board tomato in its five moods">
+- 📋 [Focus Board](https://github.com/barrynauta/focus-board): an Eisenhower matrix with a Today timeline and your calendar, focus periods through Stint, and plugins such as a feelings journal or a photo of the day
 
 - 🗂️ [Quadrant](https://github.com/barrynauta/quadrant): the second run of Focus Board, specified before a line of code is written and built with SAIL. The repository holds the specifications and how they were made
-- ⏱️ [Stint](https://github.com/barrynauta/stint): a small menu-bar timer for focus periods and breaks that other apps drive through a link, a command or a status file
+- 🍅 [Stint](https://github.com/barrynauta/stint): a small menu-bar timer for focus periods and breaks, with a tomato that follows the clock. Other apps, such as Focus Board, drive it through a link, a command or a status file
 
-  <img src="https://github.com/barrynauta/stint/raw/main/docs/tomato.png" height="80" alt="The Stint tomato">
+  <img src="https://github.com/barrynauta/stint/raw/main/docs/tomato.png" height="80" alt="The Stint tomato in its five moods">
 
 - 🐻 [Posture Pal](https://github.com/barrynauta/posture-pal): a grizzly in a judo gi who reminds you to sit tall
 
