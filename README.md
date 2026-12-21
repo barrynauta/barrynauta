@@ -4,8 +4,6 @@ Enterprise architect in the European public sector, working on interoperability,
 
 - 🏛️ Architect on [Simpl-Open](https://simpl-programme.ec.europa.eu/), the European Commission's open-source middleware for data spaces: architecture review, technical assurance and documentation quality across a multi-contractor programme
 
-
-
 #### What you'll find here
 
 **Architecture and data spaces**
@@ -16,6 +14,7 @@ Enterprise architect in the European public sector, working on interoperability,
 **AI and knowledge**
 
 - 📚 [kb-stack-docs](https://github.com/barrynauta/kb-stack-docs): a local-first markdown knowledge base for LLM retrieval
+- 🏷️ [kb-ontology](https://github.com/barrynauta/kb-ontology): a slim core ontology that gives a personal markdown knowledge base some structure (people, projects, conversations, decisions, todos) with provenance throughout, published at [ns.nauta.be](https://ns.nauta.be/)
 - 🪞 [aipse](https://github.com/barrynauta/aipse): the ideas behind AIpse, a local, values-aware digital second self
 - 🧰 [claude-code-skills](https://github.com/barrynauta/claude-code-skills): the Claude Code skills I use every day: session handoffs, teaching over many sessions, an AI wiki, an architecture council of 16 reviewers, delegating to Gemini
 
@@ -26,6 +25,11 @@ Small macOS apps; everything they keep stays on your Mac.
 - 🍅 [Focus Board](https://github.com/barrynauta/focus-board): an Eisenhower matrix with a Today list and your calendar, with an optional Pomodoro timer (and its tomato), posture nudges and plugins such as a photo of the day
 
   <img src="https://github.com/barrynauta/focus-board/raw/main/docs/tomato.png" height="80" alt="The Focus Board tomato in its five moods">
+
+- 🗂️ [Quadrant](https://github.com/barrynauta/quadrant): the second run of Focus Board, specified before a line of code is written and built with SAIL. The repository holds the specifications and how they were made
+- ⏱️ [Stint](https://github.com/barrynauta/stint): a small menu-bar timer for focus periods and breaks that other apps drive through a link, a command or a status file
+
+  <img src="https://github.com/barrynauta/stint/raw/main/docs/tomato.png" height="80" alt="The Stint tomato">
 
 - 🐻 [Posture Pal](https://github.com/barrynauta/posture-pal): a grizzly in a judo gi who reminds you to sit tall
 
@@ -48,9 +52,4 @@ Small macOS apps; everything they keep stays on your Mac.
 
 Personal projects, built with Claude Code as a pair. They don't speak for the Commission or any employer.
 
-📫 barry@nauta.be
-
-<!---
-barrynauta/barrynauta is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+🌐 [nauta.be](https://nauta.be) · 📫 barry@nauta.be
