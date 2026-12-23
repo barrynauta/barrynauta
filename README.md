@@ -23,10 +23,13 @@ Enterprise architect in the European public sector, working on interoperability,
 
 Small macOS apps; everything they keep stays on your Mac.
 
-- 📋 [Focus Board](https://github.com/barrynauta/focus-board): an Eisenhower matrix with a Today timeline and your calendar, focus periods through Stint, and plugins such as a feelings journal or a photo of the day
+- 🗂️ [Quadrant](https://github.com/barrynauta/quadrant): a menu bar app to work through the day one task at a time, with an Eisenhower matrix, a day view with focus slots, quick capture and a command line. Tasks stay in plain markdown files. Specified before a line of code was written, then built with SAIL; the repository holds the specifications, how they were made and the source
 
-- 🗂️ [Quadrant](https://github.com/barrynauta/quadrant): the second run of Focus Board, specified before a line of code is written and built with SAIL. The repository holds the specifications and how they were made
-- 🍅 [Stint](https://github.com/barrynauta/stint): a small menu-bar timer for focus periods and breaks, with a tomato that follows the clock. Other apps, such as Focus Board, drive it through a link, a command or a status file
+  <img src="https://github.com/barrynauta/quadrant/raw/main/media/quadrant-logo.png" height="100" alt="Quadrant, day planner and Eisenhower matrix">
+
+- 📋 [Focus Board](https://github.com/barrynauta/focus-board): the first version of the same idea, now replaced by Quadrant
+- 📁 [Werf](https://github.com/barrynauta/werf): a dual-pane file manager, driven by Claude. Specification and clickable mock-up for now, the app is still to come
+- 🍅 [Stint](https://github.com/barrynauta/stint): a small menu-bar timer for focus periods and breaks, with a tomato that follows the clock. Other apps, such as Quadrant, drive it through a link, a command or a status file
 
   <img src="https://github.com/barrynauta/stint/raw/main/docs/tomato.png" height="80" alt="The Stint tomato in its five moods">
 
